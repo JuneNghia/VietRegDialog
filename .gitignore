@@ -1,0 +1,13 @@
+.venv*/
+__pycache__/
+.vscode/
+.DS_Store
+outputs/
+/data/
+/data_rewrite/
+*.log
+*.h5
+*.safetensors
+*.bin
+*.pt
+*.pth
